@@ -28,8 +28,8 @@ shroomCycle helps improve sleep hygiene among friends through accountability and
 **TOOLS**<br>
 * LED Lights
 * Pressure Sensor and Bluetooth Sensor
-* Arduino <br><br>
-**PUBLIC FACE**<br>
+* Arduino <br>
+<br>**PUBLIC FACE**<br>
 A lamp with the sleep status of each user is shown using LEDs.<br><br>
 
 ## Design Iterations
