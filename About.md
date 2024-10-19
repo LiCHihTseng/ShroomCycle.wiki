@@ -4,7 +4,7 @@ When a user places their phone on a pad at the base of their lamp, their corresp
 This creates a shared sense of accountability within the group. Hence the system fosters better sleep routines by subtly indicating who is asleep, encouraging more consistent sleep patterns among the users.
 
 ***
-# WHAT MAKES shroomCycle A SOCIAL AND MOBILE TECHNOLOGY?
+##  WHAT MAKES shroomCycle A SOCIAL AND MOBILE TECHNOLOGY?
 ### Social (Collaborative) Computing 
 The lamp creates a network where users' actions (placing their phone down) affect others. This shared experience creates a sense of community and mutual accountability.
 
