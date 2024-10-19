@@ -1,4 +1,3 @@
-# Design Process
 ## Themes
 
 ## User Personas
