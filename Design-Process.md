@@ -9,6 +9,8 @@
 
 ## Ideation
 
+## Alignment with the Design for Location framework
+
 ## Design Iterations
 
 ## Build Iterations
