@@ -1,8 +1,3 @@
-# shroomCycle 
-A Concept by Team ZZzZZ | DECO3500: Social & Mobile Computing
-***
-
-# ABOUT
 shroomCycle is designed to promote healthy sleep habits in a group of friends who are University Students. 
 Each lamp features lights corresponding to each user, responding to ambient lighting changes, and turning on when someone in the group begins preparing for bed.
 When a user places their phone on a pad at the base of their lamp, their corresponding LED light turns off, signaling to the others that they are going to sleep/sleeping. 
