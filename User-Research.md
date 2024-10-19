@@ -1,4 +1,6 @@
-# User Research
+## Target Audience
+
+***
 
 ## User Personas
 
@@ -36,3 +38,13 @@
   - Reduce screen time before bed in favor of a more structured nighttime routine.
 
 _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8001-a5d6-9a183ef62ace)_
+
+***
+## Interviews
+
+
+***
+## Autoethnographies
+
+***
+## Diary Studies
