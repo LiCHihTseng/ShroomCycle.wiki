@@ -1,5 +1,6 @@
 ## Target Audience
 
+### Our Target Audience for now is Friends(University Students) who are looking to improve their sleep cycles together.
 ***
 
 ## User Personas
@@ -47,3 +48,27 @@ _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8
 
 ***
 ## Diary Studies
+ Based on our diary studies, we summarised these findings:
+### **Sleep Patterns**
+- Luke tends to sleep earlier (9:40 PM - 12 AM), while Sadisha stays up significantly later (1 AM - 4:30 AM).
+- Many participants lack a consistent wake-up time, ranging from 6:30 AM to as late as 1:30 PM.
+- Laura has a generally consistent sleep schedule influenced by class timings and social events, while Yue experiences irregular sleep due to academic pressures.
+- Napping is infrequent across all participants, except Yue, who sometimes naps during the day.
+### **Factors Affecting Sleep Quality**
+- **Academic Pressure:** Assignments, deadlines, and exams heavily impact sleep, especially for Yue, who often stays up late working on academic tasks.
+- **Screen Use:** 
+Luke tends to watch YouTube or videos before bed, while Sadisha frequently uses Instagram and reads.
+Laura and Yue also report significant phone usage before sleeping, contributing to poor sleep hygiene.
+- **Life Events:** Factors such as arguments, temperature (too hot or too cold), and social events can disrupt sleep.
+### **Bedtime Routines**
+- All participants engage with digital devices (social media, YouTube, videos) before bed, contributing to delays in falling asleep.
+- Sadisha includes reading as part of their bedtime routine, while both Laura and Yue mention occasionally showering before bed.
+- Participants sometimes handle academic tasks before sleeping, especially Yue.
+### **Morning Routines**
+- Both Luke and Sadisha alternate between waking naturally and using alarms. Yue relies on multiple alarms, while Laura typically wakes up without alarms.
+- Checking phones or social media immediately upon waking is a common habit for all participants.
+- Basic morning routines include hygiene tasks like brushing teeth and preparing for the day ahead.
+### **Key Insights for the Project:**
+- **Promoting consistent sleep schedules:** Participants, especially Sadisha and Yue, show irregular sleep patterns that could be improved with structured routines.
+- **Reducing screen time before bed:** All participants struggle with phone and device usage right before sleep, indicating that the lamp system’s phone-reducing functionality could have a significant impact.
+- **Encouraging healthier bedtime and morning habits:** Reducing phone use in favour of relaxing activities like reading or showering before bed and limiting phone checking upon waking could help foster better routines.
