@@ -19,7 +19,6 @@
   - Improve her sleep hygiene to feel more refreshed and focused during the day.
   - Stay connected with her close friends, even when studying.
   - Create a consistent bedtime routine that her friends also follow.
----
 
 ### **User Persona 2: Kevin Martínez**
 - **Age**: 28  
