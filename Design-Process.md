@@ -1,7 +1,6 @@
 ## Themes
 
 ## User Personas
-Here are two user personas for your ambient lamp project, "ShroomCycle," which fosters sleep accountability through a synchronized lighting system:
 
 ### **User Persona 1: Emma Tan**
 - **Age**: 22  
@@ -18,10 +17,6 @@ Here are two user personas for your ambient lamp project, "ShroomCycle," which f
   - Improve her sleep hygiene to feel more refreshed and focused during the day.
   - Stay connected with her close friends, even when studying.
   - Create a consistent bedtime routine that her friends also follow.
-- **How ShroomCycle Helps**:
-  - Emma uses the lamps to create a social commitment with her friends, making the process of going to bed feel less isolating and more like a group activity.
-  - The visual cue of the lamps turning off when a friend goes to sleep provides gentle pressure and motivation for her to follow suit, helping her establish a regular sleep schedule.
-
 ---
 
 ### **User Persona 2: Kevin Martínez**
@@ -39,11 +34,8 @@ Here are two user personas for your ambient lamp project, "ShroomCycle," which f
   - Get better sleep to improve work performance and reduce brain fog.
   - Strengthen relationships with his close-knit gaming group, while fostering healthier sleep habits.
   - Reduce screen time before bed in favor of a more structured nighttime routine.
-- **How ShroomCycle Helps**:
-  - Kevin and his gaming friends can synchronize their sleep habits using the lamp system, where the lighting cues create a fun, tech-driven challenge to go to bed on time.
-  - The accountability aspect helps him create boundaries between work, gaming, and rest, without feeling like he’s losing out on social time.
 
-Both Emma and Kevin represent users who would benefit from the communal, ambient nature of ShroomCycle to improve their sleep routines while maintaining social connections.
+_Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8001-a5d6-9a183ef62ace)_
 
 ## Storyboard
 ![Storyboard-for3500 (1)](https://github.com/user-attachments/assets/6f1aaa49-6b99-4c89-8e8d-d7f91c39b9fd)
