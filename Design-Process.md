@@ -42,7 +42,10 @@ Before finalizing the design, we tested the mushroom concept with users and rece
 The first design focused on testing the core components of ShroomCycle, particularly the integration of pressure sensors and LEDs. This initial prototype was a proof of concept aimed at determining whether the system could successfully detect when a phone was placed in the lamp and whether the lights could be turned off accordingly. While this prototype achieved basic functionality, it raised concerns about the wiring layout, as too much exposed wiring posed a potential hazard.
 <div>
  <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_Prototype.png" alt="Initial Prototype" style="height: 200px">
+Prototype with Pressure Sensor and LED lights
  <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_prototype2.png" alt="Initial Prototype" style="height: 200px">
+Prototype with Ambient Light Sensor integrated.
+
 </div>
 
 
