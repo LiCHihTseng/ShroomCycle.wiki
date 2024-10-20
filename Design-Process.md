@@ -1,6 +1,7 @@
 ## Themes
 Based on data collected from our User Research, we were able to identify certain themes that affected sleep in students.<br>
-<p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" alt="Affinity Diagram" width="700"></p>>br>
+<p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" alt="Affinity Diagram" width="700"></p><br>
+Social Media was mentioned by most students since they would spend at least an hour, doom-scrolling on their phones while lying down on their beds.
 
 ## Design Considerations
 
