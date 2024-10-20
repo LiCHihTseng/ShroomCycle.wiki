@@ -1,4 +1,5 @@
 ## Tradeshow (Week-12)
+![WhatsApp Image 2024-10-16 at 20 23 45_8024aa4b](https://github.com/user-attachments/assets/30ef09af-c364-492b-91f1-76d11ee76da0)
 For the tradeshow, we prepared a lot of things to present our project in a comprehensive way, and with the efforts of everyone, we got excellent feedback.
 ### **Poster**
 <img src="https://github.com/user-attachments/assets/fa51bffe-54c7-4d47-b426-9f97b939b040" alt="Building First Prototype" width="400"> 
