@@ -85,4 +85,6 @@ Once the mushroom prototype was completed, we conducted a more comprehensive use
 
 <b>Danish</b> - Creation of Design Proposal Presentation, Creation of the promotional video, User Tests, Interviewee for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Future Considerations for shroomCycle, Design Process Wiki Page.
 
-<b>Li-Chih Tseng (Jason)</b> -  Created the design proposal presentation, collected data from diary entries, Making of Prototype, Interviewee for autoethnographies, Created the survey for user testing, User tests, wrote the README page, and wrote the ethical considerations on the wiki page.
+<b>Li-Chih Tseng (Jason)</b> - Created the design proposal presentation, collected data from diary entries, Making of Prototype, Interviewee for autoethnographies, Created the survey for user testing, User tests, wrote the README page, and wrote the ethical considerations on the wiki page.
+
+<b>Xinyi Xu</b> - Literature Research on Problem Space, Creation of Design Proposal Presentation, Collecting Data from Diary Entries, Making of Prototype, Interviewee for Autoethnographies, User Tests, Creation of Brochure, Tradeshow Presentation, About Wiki Page, Literature Review Wiki Page.
