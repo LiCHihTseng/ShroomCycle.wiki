@@ -11,6 +11,12 @@ Based on data collected from our User Research, we were able to identify certain
 Social Media was mentioned by most students since they would spend at least an hour, doom-scrolling on their phones while lying down on their beds.
 
 ## Design Considerations
+Post generating the themes and affinity diagram, our design considerations for the project were that it should
+* Help improve Sleep Quality
+* Help Reduce Screen Time prior to sleeping
+* Be Easy to use
+* Be Collaborative (Social) and Contextual (Mobile)
+* Be Affordable
 
 ## Ideation
 
