@@ -1,14 +1,13 @@
 ## Themes
 <p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" width="700"></p>
 
+## Design Considerations
+
+## Ideation
 
 
 ## Storyboard
 <p align="center"><img src="https://github.com/user-attachments/assets/6f1aaa49-6b99-4c89-8e8d-d7f91c39b9fd" width="700"></p>
-
-## Design Considerations
-
-## Ideation
 
 ## Alignment with the Design for Location Framework
 ![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_<br>
