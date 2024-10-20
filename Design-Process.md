@@ -63,11 +63,11 @@ During the creation of ShroomCycle, we went through two major design iterations,
 <h4>Initial Prototype: Testing Basic Functionality</h4>
 Before finalizing the design, we tested the mushroom concept with users and received mostly positive feedback: out of 42 participants, only 12 expressed dissatisfaction or felt indifferent about the design.
 
-The first design focused on testing the core components of ShroomCycle, particularly the integration of pressure sensors and LEDs. This initial prototype was a proof of concept aimed at determining whether the system could successfully detect when a phone was placed in the lamp and whether the lights could be turned off accordingly. While this prototype achieved basic functionality, it raised concerns about the wiring layout, as too much exposed wiring posed a potential hazard.
+The first design focused on testing the core components of ShroomCycle, particularly the integration of pressure sensors and LEDs. This initial prototype was a proof of concept aimed at determining whether the system could successfully detect when a phone was placed in the lamp and whether the lights could be turned off accordingly. While this prototype achieved basic functionality, it raised concerns about the wiring layout, as too much exposed wiring posed a potential hazard.<br>
 
- <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_Prototype.png" alt="Initial Prototype" width="400"><br>
+<p align="center"><img width="400" alt="image" src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_Prototype.png"></p><br>
 Prototype with Pressure Sensor and LED lights<br><br>
- <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_prototype2.png" alt="Initial Prototype" width="400"><br>
+<p align="center"><img width="400" alt="image" src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_prototype2.png"></p><br>
 Prototype with Ambient Light Sensor integrated.
 
 <h4>Iteration #1: Introducing the Mushroom Design</h4>
@@ -79,8 +79,12 @@ This phase focused on constructing the physical prototype of the mushroom lamp. 
 <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Make_Shroom.png" alt="Initial Prototype" width="400">
 
 
-<h4>Final Prototype: User Testing and Feedback</h4>
-Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. The survey can be accessed here. This feedback was crucial for understanding user preferences and refining the product further.<br>
+<h4>Final Prototype</h4>
 <p align="center"><img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Final Prototype" width="400"></p>
+
+## User Testing
+Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. This feedback was crucial for understanding user preferences and refining the product further. More details can be seen on the User Testing Page<br>
+<p align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/a3c4da0e-be78-40df-b088-755a6c0b2005"></p><br>
+
 
 
