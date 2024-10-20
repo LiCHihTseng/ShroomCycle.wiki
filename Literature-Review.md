@@ -15,7 +15,7 @@ Research shows that 48.7% of university students experience poor sleep quality, 
 Online communities play a critical role in building and sharing knowledge about sleep among users. These communities provide a collaborative platform for users to exchange insights and experiences. By integrating collaborative features, sleep technologies can help create supportive environments where users hold each other accountable, share their progress, and gain insights from their peers’ experiences.
 
 ### Technology in Sleep Improvement
-Wearable devices like smartwatches and sleep-tracking rings are commonly used technology to track data on users' sleep pattern. These technologies provide users with insights to help them better understand and improve their sleep. Moreover, meditation and relaxation apps that offer guided meditations, and soothing sounds can be used as intervention to promote relaxation before bedtime and reduce sleep latency.
+Wearable devices like smartwatches and sleep-tracking rings are commonly used technology to track data on users' sleep pattern. These technologies provide users with insights to help them better understand and improve their sleep. Moreover, meditation and relaxation apps that offer guided meditations, and soothing sounds are used as intervention to promote relaxation before bedtime and reduce sleep latency.
 
 ***
 ## Gaps in the Literature
