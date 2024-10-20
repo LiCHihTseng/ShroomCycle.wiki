@@ -1,5 +1,6 @@
 ## Themes
-<p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" width="700"></p>
+Based on data collected from our User Research, we were able to identify certain themes that affected sleep in students.<br>
+<p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" alt="Affinity Diagram" width="700"></p>>br>
 
 ## Design Considerations
 
