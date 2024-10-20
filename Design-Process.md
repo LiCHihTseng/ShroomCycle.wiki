@@ -9,7 +9,7 @@
 ## Ideation
 
 ## Alignment with the Design for Location Framework
-![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_<br>
+<p align="center">![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_</p><br>
 
 **MOTIVATIONS**<br>
 An unobtrusive way to improve sleep hygiene. <br><br>
@@ -60,7 +60,6 @@ This phase focused on constructing the physical prototype of the mushroom lamp. 
 
 <h4>Final Prototype: User Testing and Feedback</h4>
 Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. The survey can be accessed here. This feedback was crucial for understanding user preferences and refining the product further.<br>
-<img src="https://github.com/user-attachments/assets/9d2d1579-dfe4-44c8-845b-c2f5ffbd7a2b" alt="Final Prototype" width="400">
-<img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Final Prototype" width="400">
+<p align="center"><img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Final Prototype" width="400"></p>
 
 
