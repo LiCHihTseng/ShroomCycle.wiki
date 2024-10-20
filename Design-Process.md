@@ -53,8 +53,8 @@ Prototype with Ambient Light Sensor integrated.
 After identifying issues with exposed wiring in the initial design, we pivoted to the mushroom-shaped lamp, which offered better space for cable management and a cleaner design. This mushroom design was not only safer but also allowed for more creative flexibility in housing the electronics. We integrated an Ambient Light Sensor in this iteration, enabling the lamp to detect when the room became dark and automatically adjust the lighting accordingly, enhancing its usability in varied lighting conditions.
 
 <h4>Building the Mushroom</h4>
-This phase focused on constructing the physical prototype of the mushroom lamp. The design was crafted to hide all cables neatly within the mushroom's stem, offering both a minimalist aesthetic and a functional solution for cable management. The build incorporated pressure sensors, LEDs, and ambient light sensors, ensuring that the prototype was not only safe but also responsive to user interactions.
-<img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Make_Shroom.png" alt="Initial Prototype" width="200"></img>
+This phase focused on constructing the physical prototype of the mushroom lamp. The design was crafted to hide all cables neatly within the mushroom's stem, offering both a minimalist aesthetic and a functional solution for cable management. The build incorporated pressure sensors, LEDs, and ambient light sensors, ensuring that the prototype was not only safe but also responsive to user interactions.<br>
+<img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Make_Shroom.png" alt="Initial Prototype" width="600"></img>
 
 <h4>Final Prototype: User Testing and Feedback</h4>
 Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. The survey can be accessed here. This feedback was crucial for understanding user preferences and refining the product further.
