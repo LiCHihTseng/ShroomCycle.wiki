@@ -9,7 +9,7 @@
 ## Ideation
 
 ## Alignment with the Design for Location Framework
-<p align="center">![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_</p><br>
+<p align="center"><img src="https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251> <br> _http://designforlocation.org/images/diagram.png_</p><br>
 
 **MOTIVATIONS**<br>
 An unobtrusive way to improve sleep hygiene. <br><br>
