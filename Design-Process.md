@@ -47,8 +47,8 @@ A Mobile Phone<br><br>
 **THEME/NARRATIVE**<br>
 shroomCycle helps improve sleep hygiene among friends through accountability and nudging.<br><br>
 **TRAJECTORY**<br>
-* When any user turns off their Bedroom light, it activates the lamp which indicates to other users that  someone has slept/might sleep soon.
-* User places their phone on the lamp stand to turn off their corresponding light and signal other users that they are going to sleep.
+* When any user turns off their Bedroom light, it activates the lamp which indicates to other users that someone has slept/might sleep soon.
+* User places their phone on the lampstand to turn off their corresponding light and signal other users that they are going to sleep.
 * All the users can view who is asleep or awake based on the status of their light.<br><br>
 **TOOLS**<br>
 * LED Lights
@@ -63,21 +63,15 @@ During the creation of ShroomCycle, we went through two major design iterations,
 <h4>Initial Prototype: Testing Basic Functionality</h4>
 Before finalizing the design, we tested the mushroom concept with users and received mostly positive feedback: out of 42 participants, only 12 expressed dissatisfaction or felt indifferent about the design.
 
-The first design focused on testing the core components of ShroomCycle, particularly the integration of pressure sensors and LEDs. This initial prototype was a proof of concept aimed at determining whether the system could successfully detect when a phone was placed in the lamp and whether the lights could be turned off accordingly. While this prototype achieved basic functionality, it raised concerns about the lamp staying active during day time. Hence a second iteration of the prototype was made with the inclusion of an Ambient Light Sensor that would detect when a user has turned off the lights in their bedroom, which would then turn on the system, signalling other users that one of the users has decided to go to bed.<br>
+The first design focused on testing the core components of ShroomCycle, particularly the integration of pressure sensors and LEDs. This initial prototype was a proof of concept aimed at determining whether the system could successfully detect when a phone was placed in the lamp and whether the lights could be turned off accordingly. While this prototype achieved basic functionality, it raised concerns about the lamp staying active during the day or when the lights are turned on in the room. Hence a second iteration of the prototype was made with the inclusion of an Ambient Light Sensor that would detect when a user has turned off the lights in their bedroom, which would then turn on the system, signalling other users that one of the users has decided to go to bed.<br>
 
 <p align="center"><img width="400" alt="image" src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_Prototype.png"><br>Prototype with Pressure Sensor and LED lights</p><br>
-<br><br>
 <p align="center"><img width="400" alt="image" src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Initial_prototype2.png"><br>Prototype with Ambient Light Sensor integrated.</p><br>
-
-
-<h4>Iteration #1: Introducing the Mushroom Design</h4>
-After identifying issues with exposed wiring in the initial design, we pivoted to the mushroom-shaped lamp, which offered better space for cable management and a cleaner design. This mushroom design was not only safer but also allowed for more creative flexibility in housing the electronics. We integrated an Ambient Light Sensor in this iteration, enabling the lamp to detect when the room became dark and automatically adjust the lighting accordingly, enhancing its usability in varied lighting conditions.
 
 <h4>Building the Mushroom</h4>
 This phase focused on constructing the physical prototype of the mushroom lamp. The design was crafted to hide all cables neatly within the mushroom's stem, offering both a minimalist aesthetic and a functional solution for cable management. The build incorporated pressure sensors, LEDs, and ambient light sensors, ensuring that the prototype was not only safe but also responsive to user interactions.<br>
 <img src="https://github.com/user-attachments/assets/892b0293-3677-4073-a82d-53a9979b5eb8" alt="Building First Prototype" width="400">
 <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Make_Shroom.png" alt="Initial Prototype" width="400">
-
 
 <h4>Final Prototype</h4>
 <p align="center"><img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Final Prototype" width="400"></p>
