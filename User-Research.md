@@ -41,7 +41,7 @@ _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8
 
 ***
 ## Interviews
-Based on interviews with 12 university students, we found out:
+Based on interviews with 10 university students, we found out:
 ### **Sleep Duration and Quality**
 - 58%(7/12) of interviewees reported poor sleep quality.
 - Average sleep duration: 6.2 hours/day.
@@ -96,7 +96,7 @@ After researching Autoethnographies in our group, the autoethnography summary is
 - Although some participants stay up late socializing with friends, they also consciously calculate their sleep time and try to prioritize sleep. Some participants exhibit healthy sleep habits, such as avoiding phone use before bed or limiting social activities.
 ***
 ## Diary Studies
- Based on our diary studies for 12 participants, we summarised these findings:
+ Based on our diary studies for 10 participants, we summarised these findings:
 ### **Sleep Patterns**
 - Luke tends to sleep earlier (9:40 PM - 12 AM), while Sadisha stays up significantly later (1 AM - 4:30 AM).
 - Many participants lack a consistent wake-up time, ranging from 6:30 AM to as late as 1:30 PM.
