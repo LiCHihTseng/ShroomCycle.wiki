@@ -83,4 +83,4 @@ Once the mushroom prototype was completed, we conducted a more comprehensive use
 ## Work Done by Team Members
 <b>Derek</b> - Circuit and Arduino code, Logo Design, Creation of Design Proposal Presentation, Creation of Template for Diary Entry, Interviewer for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Design Process Wiki Page
 
-
+<b>Danish</b> - Creation of Design Proposal Presentation, Creation of the promotional video, User Tests, Interviewee for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Design Process Wiki Page.
