@@ -3,7 +3,8 @@
 Sleep is considered an essential need for students and from our personal experiences, we were able to see that students in general often take it for granted, staying up late at night and sleeping at odd times due to a variety of reasons. This is why we decided to choose the selected domain as our problem space.
 
 ## Target Audience
-
+**Friends who are University Students, who want to improve their sleep hygiene together**<br>
+We chose University Students as our Target Audience. This was mentioned to be "Too Broad" by the tutors in their feedback during our design proposal presentation. Thus we decided to narrow down our target audience to Friends who are University Students, who want to improve their sleep hygiene together.
 ## Themes
 Based on data collected from our User Research, we were able to identify certain themes that affected sleep in students.<br>
 <p align="center"><img src="https://github.com/user-attachments/assets/aedb1cba-78b9-4ad3-9abb-1ded8887831a" alt="Affinity Diagram" width="700"></p>
