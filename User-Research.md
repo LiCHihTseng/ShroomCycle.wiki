@@ -45,7 +45,19 @@ _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8
 
 ***
 ## Autoethnographies
-
+After researching Autoethnographies in our group, the autoethnography summary is listed below.
+### **Sleep Patterns**
+- Most participants tend to go to bed between 1-2 AM, indicating a generally late bedtime. This suggests their sleep schedule is inconsistent with an ideal sleep cycle, potentially impacting daytime energy and focus.
+### **Impact of Digital Devices**
+- Many participants use electronic devices, especially phones, either before bed or after waking up. This behavior is thought to delay sleep onset and affect sleep quality. Some participants mentioned continuing to use devices after waking, such as watching YouTube or playing games.
+### **Alarms and Natural Waking**
+- Several participants rely on multiple alarms to ensure they wake up on time, which may contribute to feeling tired in the morning. Some participants wake up naturally at certain times due to their body clock but still set alarms as a backup.
+### **Sleep Disruptions and Environmental Factors**
+- Environmental factors like noise and room temperature significantly affect participants' sleep quality. For example, some reported being disturbed by noises from air conditioning or refrigerators. While earplugs help mitigate noise, they can also influence the sleep experience.
+### **Health Habits and Diet**
+- Some participants have the habit of drinking sugary beverages, especially at night, which may delay sleep. Additionally, participants noted seasonal issues, such as cramps during winter, further impacting their sleep.
+### **Sleep Prioritization and Self-Management**
+- Although some participants stay up late socializing with friends, they also consciously calculate their sleep time and try to prioritize sleep. Some participants exhibit healthy sleep habits, such as avoiding phone use before bed or limiting social activities.
 ***
 ## Diary Studies
  Based on our diary studies, we summarised these findings:
