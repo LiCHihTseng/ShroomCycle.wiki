@@ -81,6 +81,6 @@ Once the mushroom prototype was completed, we conducted a more comprehensive use
 <p align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/a3c4da0e-be78-40df-b088-755a6c0b2005"><br>User Testing</p><br>
 
 ## Work Done
-**Derek ** - Circuit and Arduino code, Logo Design, Creation of Design Proposal Presentation, Creation of Template for Diary Entry, Interviewer for Autoethnographies, Making of Prototype
+<b>Derek</b> - Circuit and Arduino code, Logo Design, Creation of Design Proposal Presentation, Creation of Template for Diary Entry, Interviewer for Autoethnographies, Making of Prototype
 
 
