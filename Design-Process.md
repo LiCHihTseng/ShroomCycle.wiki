@@ -55,8 +55,10 @@ After identifying issues with exposed wiring in the initial design, we pivoted t
 <h4>Building the Mushroom</h4>
 This phase focused on constructing the physical prototype of the mushroom lamp. The design was crafted to hide all cables neatly within the mushroom's stem, offering both a minimalist aesthetic and a functional solution for cable management. The build incorporated pressure sensors, LEDs, and ambient light sensors, ensuring that the prototype was not only safe but also responsive to user interactions.<br>
 <img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/Make_Shroom.png" alt="Initial Prototype" width="400">
+<img src="https://github.com/user-attachments/assets/892b0293-3677-4073-a82d-53a9979b5eb8" alt="Building First Prototype" width="400">
+
 
 <h4>Final Prototype: User Testing and Feedback</h4>
-Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. The survey can be accessed here. This feedback was crucial for understanding user preferences and refining the product further.
-<img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Initial Prototype" width="500">
+Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. The survey can be accessed here. This feedback was crucial for understanding user preferences and refining the product further.<br>
+<img src="https://github.com/LiCHihTseng/ShroomCycle/blob/main/source/ShroomCycle.png" alt="Initial Prototype" width="400">
 
