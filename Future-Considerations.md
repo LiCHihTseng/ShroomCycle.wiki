@@ -1,5 +1,4 @@
-# Future Considerations
-***
+
 ## Current Challenge
 One of the issues with our current design is that users can place any object on the pressure plate, not just smartphones. This can lead to the misuse of the intended functionality of our device. To address this, we need a more reliable method to ensure that only smartphones are recognized when placed on the pressure plate.
 
