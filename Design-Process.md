@@ -24,9 +24,6 @@ Post generating the themes and affinity diagram, our design considerations for t
 ## Storyboard
 <p align="center"><img src="https://github.com/user-attachments/assets/6f1aaa49-6b99-4c89-8e8d-d7f91c39b9fd" width="700"></p>
 
-## Alignment with the Design for Location Framework
-![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_<br>
-
 **MOTIVATIONS**<br>
 An unobtrusive way to improve sleep hygiene. <br><br>
 **PEOPLE**<br>
@@ -47,6 +44,8 @@ shroomCycle helps improve sleep hygiene among friends through accountability and
 * Arduino <br>
 <br>**PUBLIC FACE**<br>
 A lamp with the sleep status of each user is shown using LEDs.<br><br>
+## Alignment with the Design for Location Framework
+![diagram](https://github.com/user-attachments/assets/7e862a90-a4b0-40bf-ad2e-f22bfd332251) <br> _http://designforlocation.org/images/diagram.png_<br>
 
 ## Design Iterations
 
