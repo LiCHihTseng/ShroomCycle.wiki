@@ -83,6 +83,6 @@ Once the mushroom prototype was completed, we conducted a more comprehensive use
 ## Work Done by Team Members
 <b>Derek</b> - Circuit and Arduino code, Logo Design, Creation of Design Proposal Presentation, Creation of Template for Diary Entry, Interviewer for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Design Process Wiki Page
 
-<b>Danish</b> - Creation of Design Proposal Presentation, Creation of the promotional video, User Tests, Interviewee for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Design Process Wiki Page.
+<b>Danish</b> - Creation of Design Proposal Presentation, Creation of the promotional video, User Tests, Interviewee for Autoethnographies, Making of Prototype, Creation of Tradeshow Presentation, Future Considerations for shroomCycle, Design Process Wiki Page.
 
 <b>Li-Chih Tseng (Jason)</b> -  Created the design proposal presentation, collected data from diary entries, Making of Prototype, Interviewee for autoethnographies, Created the survey for user testing, User tests, wrote the README page, and wrote the ethical considerations on the wiki page.
