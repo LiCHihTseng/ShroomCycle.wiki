@@ -7,6 +7,9 @@ For the tradeshow, we prepared a lot of things to present our project in a compr
 - We incorporated these elements into the poster to comprehensively showcase the validity and completeness of our university student sleep improvement project. By displaying the problem context, user research, design considerations, and the iteration of three prototypes, we enable viewers to understand how our team progressively optimized the solution based on research findings, ultimately developing a smart lamp system that considers both social factors and practicality. This logical presentation helps others understand the rationale behind our design decisions and the value of our project.
 
 ### **Brochure**
+<img src="https://github.com/user-attachments/assets/34f478be-b9e1-41bd-abc8-f1d200b74408" alt="Building First Prototype" width="400"> 
+
+
 - Our brochure showcases our ShroomCycle project through five key sections: a headline that emphasizes the core benefit ("Switch Off, Sleep Better"), an introduction highlighting the collaborative sleep assistant concept, key features explaining the smart and social aspects, benefits that users will love, and a clear target audience statement. Each section is designed with concise, engaging copy and a friendly visual style using a cohesive blue color scheme.
 - We structured the brochure this way to effectively communicate our product's value proposition to university students struggling with sleep issues. By presenting the information in a clear, hierarchical manner - from the attention-grabbing headline to the specific features and benefits - we help potential users quickly understand how ShroomCycle can solve their sleep problems through its unique combination of smart technology and social motivation. The casual, approachable tone and clean layout make the complex technology feel accessible and appealing to our student audience.
 
