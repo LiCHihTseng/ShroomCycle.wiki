@@ -80,5 +80,7 @@ This phase focused on constructing the physical prototype of the mushroom lamp. 
 Once the mushroom prototype was completed, we conducted a more comprehensive user evaluation using a survey to gather feedback. Participants engaged with ShroomCycle and shared their thoughts on its functionality and design. This feedback was crucial for understanding user preferences and refining the product further. More details can be seen on the User Testing Page<br>
 <p align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/a3c4da0e-be78-40df-b088-755a6c0b2005"><br>User Testing</p><br>
 
+## Work Done
+**Derek **- Circuit and Arduino code, Logo Design, Creation of Design Proposal Presentation, Creation of Template for Diary Entry, Interviewer for Autoethnographies, Making of Prototype
 
 
