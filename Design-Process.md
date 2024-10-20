@@ -13,8 +13,8 @@ Social Media was mentioned by most students since they would spend at least an h
 ## Design Considerations
 Post generating the themes and affinity diagram, our design considerations for the project were that it should
 * Help improve Sleep Quality
-* Help Reduce Screen Time prior to sleeping
-* Be Easy to use
+* Help Reduce Screen Time before sleeping
+* Be Easy to use and Accessible
 * Be Collaborative (Social) and Contextual (Mobile)
 * Be Affordable
 
