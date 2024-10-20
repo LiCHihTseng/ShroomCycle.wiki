@@ -25,7 +25,7 @@ Our idea to ensure that the user has stopped using their phone, was to build a *
 For this prototype, decided to make use of a **pressure sensor** to act as the system that detects whether the user has stopped using their phone since we were unable to implement the NFC detection and wireless charging.<br>
 We chose to shape our lamp like a mushroom with the LED lights positioned at the top of the mushroom at the spots and the phone detection pad to be at the bottom. The design can be seen below.<br>
 <p align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/bc6cbd8b-c344-478a-b42b-5f63ac66aeee"></p><br>
-Inspired by how Mushrooms worked in **Mario**, we chose our lamp to take the shape of a Mushroom since we wanted to help users "_Grow_" their sleep cycles by using it.
+Inspired by how Mushrooms worked in <b>Mario</b>, we chose our lamp to take the shape of a Mushroom since we wanted to help users <i>"Grow"</i> their sleep cycles by using it.
 
 
 
