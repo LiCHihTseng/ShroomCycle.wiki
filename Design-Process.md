@@ -2,7 +2,7 @@
 
 
 ## Storyboard
-<img src="https://github.com/user-attachments/assets/6f1aaa49-6b99-4c89-8e8d-d7f91c39b9fd" width="500"></img>
+<img src="https://github.com/user-attachments/assets/6f1aaa49-6b99-4c89-8e8d-d7f91c39b9fd" width="700"></img>
 
 ## Design Considerations
 
