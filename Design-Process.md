@@ -23,8 +23,8 @@ We wanted to make a system that would help users improve their sleep hygiene thr
 Our initial idea involved creating a lamp with a set of very bright LED lights. Each Lamp would control a single light in each of the lamps in the friend group and it would turn off only when the user stops using their phone. Considering the ethical issues where people might affect the sleep of others, we decided to change these bright lights to be subtle and ambient. This pivot is because we decided that the lamp should act as a reminder, nudging other users that one of their friends has gone to sleep and that they probably should too.<br>
 Our idea to ensure that the user has stopped using their phone, was to build a NFC stage that would detect the phone as well as wirelessly charge it.
 For this prototype, decided to make use of a pressure sensor to act as the system that detects whether the user has stopped using their phone since we were unable to implement the NFC detection and wireless charging.<br>
-We chose to shape our lamp like a mushroom with the LED lights positioned at the top of the mushroom at the spots and the phone detection pad to be at the bottom. The design can be seen as below.
-<img width="282" alt="image" src="https://github.com/user-attachments/assets/bc6cbd8b-c344-478a-b42b-5f63ac66aeee">
+We chose to shape our lamp like a mushroom with the LED lights positioned at the top of the mushroom at the spots and the phone detection pad to be at the bottom. The design can be seen as below.<br>
+<p align="center"><img width="282" alt="image" src="https://github.com/user-attachments/assets/bc6cbd8b-c344-478a-b42b-5f63ac66aeee"></p>
 
 
 
