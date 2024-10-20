@@ -41,7 +41,43 @@ _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8
 
 ***
 ## Interviews
-
+Based on interviews with 12 university students, we found out:
+### **Sleep Duration and Quality**
+- 58%(7/12) of interviewees reported poor sleep quality.
+- Average sleep duration: 6.2 hours/day.
+- Perceived ideal sleep duration: 8-9 hours/day.
+- 50%(6/12) of students reported difficulty maintaining a regular sleep schedule.
+### **Major Factors Affecting Sleep**
+- **Academic Pressure (75% mentioned):**
+  - Assignment deadlines leading to late nights
+  - Exam anxiety affecting sleep onset
+  - Irregular study schedules disrupting biological clock
+- **Environmental Factors (75% mentioned):**
+  - High sensitivity to noise
+  - Light interference
+  - Asynchronous roommate schedules
+- **Mental Health (50% mentioned):**
+  - Anxiety symptoms
+  - Depressive mood
+  - Difficulty in stress management
+### **Coping Strategy Analysis**
+- **Technology Assistance (58.3%):**
+  - ASMR videos
+  - White noise
+  - Lifestyle vlogs
+- **Medical Assistance (33.3%):**
+  - Sleep-aiding tea
+  - Prescription medication
+- **Exercise Habits (41.7%):**
+  - Daytime exercise
+  - Avoiding intense exercise before bedtime
+- **Other Methods (25%):**
+  - Schedule adjustment
+  - Environment optimization
+### **Key Insights**
+- While students recognize the importance of 8-9 hours of sleep, most only achieve 6.2 hours on average, with environmental and academic factors creating significant barriers to achieving optimal sleep patterns.
+- Sleep quality is affected by a complex interplay of factors including academic pressure, living environment, and mental health status, suggesting the need for a comprehensive approach to sleep improvement.
+- Students employ a range of solutions from technological aids to medical assistance, indicating that no single approach is universally effective for addressing sleep issues in the university context.
 
 ***
 ## Autoethnographies
@@ -60,7 +96,7 @@ After researching Autoethnographies in our group, the autoethnography summary is
 - Although some participants stay up late socializing with friends, they also consciously calculate their sleep time and try to prioritize sleep. Some participants exhibit healthy sleep habits, such as avoiding phone use before bed or limiting social activities.
 ***
 ## Diary Studies
- Based on our diary studies, we summarised these findings:
+ Based on our diary studies for 12 participants, we summarised these findings:
 ### **Sleep Patterns**
 - Luke tends to sleep earlier (9:40 PM - 12 AM), while Sadisha stays up significantly later (1 AM - 4:30 AM).
 - Many participants lack a consistent wake-up time, ranging from 6:30 AM to as late as 1:30 PM.
