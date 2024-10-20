@@ -41,6 +41,9 @@ _Personas have been created using ChatGPT (https://chatgpt.com/c/67139079-71c8-8
 
 ***
 ## Interviews
+
+<img src="https://github.com/user-attachments/assets/5085b05b-55cb-498b-a3c5-ae16aec15e2c" alt="Building First Prototype" width="400"> 
+
 Based on interviews with 10 university students, we found out:
 ### **Sleep Duration and Quality**
 - 58%(7/12) of interviewees reported poor sleep quality.
