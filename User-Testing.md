@@ -13,4 +13,3 @@ In our user research for shroomCycle, we conducted think-aloud sessions with uni
 ***
 
 <img src="https://github.com/user-attachments/assets/c4bb1ba7-63de-4cf9-8d4d-e63a7813d5c9" alt="Building First Prototype" width="400"> <br/>
-<img src="https://github.com/user-attachments/assets/24ca2397-1049-4018-a9a9-c7b928cd690a# " alt="Building First Prototype" width="400"> 
