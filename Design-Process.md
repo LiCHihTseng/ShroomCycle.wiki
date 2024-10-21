@@ -88,3 +88,5 @@ Once the mushroom prototype was completed, we conducted a more comprehensive use
 <b>Li-Chih Tseng (Jason)</b> - Created the design proposal presentation, collected data from diary entries, Making of Prototype, Interviewee for autoethnographies, Created the survey for user testing, User tests, wrote the README page, and wrote the ethical considerations on the wiki page.
 
 <b>Xinyi Xu</b> - Literature Research on Problem Space, Creation of Design Proposal Presentation, Collecting Data from Diary Entries, Design of Prototype, Making of Prototype, Interviewee for Autoethnographies, User Tests, Creation of Brochure, About Wiki Page, Literature Review Wiki Page.
+
+<b>Yutian Zeng (Yuna)</b> - Collected data from diary entries and did interviews, Created persona, drew the storyboard, Interviewee for Autoethnographies, Made the poster for trade show, wrote the User Research page, and wrote the Trade Show page on Wiki page
